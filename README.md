@@ -6,7 +6,6 @@
  | (_| | | (_| |/ / (_) >  <| | (_| |  __/
   \__,_|_|\__,_/___\___/_/\_\_|\__,_|\___|
 ```
-[![committers.top badge](https://user-badge.committers.top/armenia_private/diazoxide.svg)](https://user-badge.committers.top/armenia_private/diazoxide)
 
 - 😆 Why "diazoxide"? - Just a random word
 - 🔭 I’m currently working on EasyDMARC
